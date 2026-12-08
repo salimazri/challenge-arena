@@ -18,7 +18,7 @@ nav{grid-template-columns:repeat(4,minmax(0,1fr))}nav button{min-height:58px;tex
 @media(prefers-reduced-motion:no-preference){.game-card{transition:transform .15s,filter .15s}.game-card:active{transform:scale(.98)}}
 
 .secret-placeholder{height:135px;border:1px dashed #5b7292;border-radius:13px;background:#081728;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;margin:12px 0;color:var(--muted)}.secret-placeholder span{font-size:34px}.image-team>button{width:100%;min-height:48px}.submission{margin-top:19px;display:flex;flex-direction:column;gap:8px}.submission label{font-size:14px;color:var(--muted)}.submission input{width:100%}.compare-team{margin:14px 0}.compare-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:center}.compare-pair>div{min-width:0}.compare-photo{width:100%;height:clamp(160px,31vw,360px);object-fit:contain;display:block;border-radius:10px;background:#081421;margin:9px 0}.image-credit{display:block;font-size:11px;line-height:1.6;color:var(--muted)}.image-credit a{color:var(--cyan)}.modal .secret{width:auto;max-width:100%;max-height:65vh;object-fit:contain}.modal section{width:min(1150px,100%)}.tv .submission,.tv .image-team>button{display:none!important}
-.team-progress{margin:16px 0}.turn-active{border:2px solid var(--gold);background:#243653}.turn-title{padding:13px 16px;margin:18px 0;border-right:5px solid var(--accent);background:#243653;border-radius:9px;font-size:20px;font-weight:bold}.round-dots{display:flex;gap:5px;flex-wrap:wrap}.dot{display:grid;place-items:center;border-radius:50%;height:30px;width:30px;background:#23364d;color:var(--muted);font-weight:bold}.dot.win{background:#23665f;color:#fff}.dot.lose{background:#843d46;color:#fff}.team-progress h3{overflow-wrap:anywhere}.safe-feedback{display:grid;gap:8px;padding:12px;margin:12px 0;border:1px solid;border-radius:10px;line-height:1.6}.safe-ok{background:#143c38;border-color:#489b7d;color:#b4f7cc}.safe-bad{background:#432631;border-color:#a35762;color:#ffd0d4}.safe-code{font-size:26px;letter-spacing:3px;color:#fff;font-weight:bold;font-variant-numeric:tabular-nums}.recall-options button{font-size:26px;min-width:54px;min-height:54px}.recall-options button[aria-pressed=true]{background:#23665f;outline:2px solid var(--cyan)}.tv .recall-options button{pointer-events:none}</style></head><body><main><header><div><div class="eyebrow">مسابقات عائلية • الإصدار 20</div><h1>ساحة التحدي</h1><div style="color:var(--muted)">فكر • تعاون • تنافس</div></div><div class="toolbar"><button class="outline" id="tvButton" onclick="toggleTV()">📺 وضع العرض</button><button class="outline" id="soundButton" onclick="toggleSound()">🔊 الصوت</button><button class="outline" onclick="full()">⛶ ملء الشاشة</button><button class="outline" id="resetPoints" onclick="resetAll()">إعادة النقاط</button><button class="gold host-only" onclick="newSession(true)">إعادة المسابقة من البداية</button></div></header><div class="tv-banner">وضع العرض — لإدارة اللعبة اضغط العودة للتحكم. عند مشاركة شاشة الآيباد يرى الجميع الشاشة نفسها.</div><div class="scores" id="scores"></div><nav id="nav"></nav><section class="panel" id="panel"></section><footer><span>النقاط تُحفظ في هذا المتصفح فقط • مشاركة الهواتف المباشرة غير مفعلة بعد.</span><span>ساحة التحدي / 20</span></footer></main><div class="modal hidden" id="modal"><section id="modalBody"></section></div><script>
+.team-progress{margin:16px 0}.turn-active{border:2px solid var(--gold);background:#243653}.turn-title{padding:13px 16px;margin:18px 0;border-right:5px solid var(--accent);background:#243653;border-radius:9px;font-size:20px;font-weight:bold}.round-dots{display:flex;gap:5px;flex-wrap:wrap}.dot{display:grid;place-items:center;border-radius:50%;height:30px;width:30px;background:#23364d;color:var(--muted);font-weight:bold}.dot.win{background:#23665f;color:#fff}.dot.lose{background:#843d46;color:#fff}.team-progress h3{overflow-wrap:anywhere}.safe-feedback{display:grid;gap:8px;padding:12px;margin:12px 0;border:1px solid;border-radius:10px;line-height:1.6}.safe-ok{background:#143c38;border-color:#489b7d;color:#b4f7cc}.safe-bad{background:#432631;border-color:#a35762;color:#ffd0d4}.safe-code{font-size:26px;letter-spacing:3px;color:#fff;font-weight:bold;font-variant-numeric:tabular-nums}.recall-options button{font-size:26px;min-width:54px;min-height:54px}.recall-options button[aria-pressed=true]{background:#23665f;outline:2px solid var(--cyan)}.tv .recall-options button{pointer-events:none}</style></head><body><main><header><div><div class="eyebrow">مسابقات عائلية • الإصدار 21</div><h1>ساحة التحدي</h1><div style="color:var(--muted)">فكر • تعاون • تنافس</div></div><div class="toolbar"><button class="outline" id="tvButton" onclick="toggleTV()">📺 وضع العرض</button><button class="outline" id="soundButton" onclick="toggleSound()">🔊 الصوت</button><button class="outline" onclick="full()">⛶ ملء الشاشة</button><button class="outline" id="resetPoints" onclick="resetAll()">إعادة النقاط</button><button class="gold host-only" onclick="newSession(true)">إعادة المسابقة من البداية</button></div></header><div class="tv-banner">وضع العرض — لإدارة اللعبة اضغط العودة للتحكم. عند مشاركة شاشة الآيباد يرى الجميع الشاشة نفسها.</div><div class="scores" id="scores"></div><nav id="nav"></nav><section class="panel" id="panel"></section><footer><span>النقاط تُحفظ في هذا المتصفح فقط • مشاركة الهواتف المباشرة غير مفعلة بعد.</span><span>ساحة التحدي / 21</span></footer></main><div class="modal hidden" id="modal"><section id="modalBody"></section></div><script>
 const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const tabs=['البداية','سرعة البديهة','لغز الكرات','تحدي الصورة','افتح الخزنة','تحدي الذاكرة','خمّن أشهر الإجابات','التمثيل الصامت','اكتشف الرابط','تحدي الحروف','الكلمات الممنوعة','النتائج'];const accents=['#5ee3e1','#f5cf79','#bca5ff','#ff9bad','#92da83','#91b9ff'];const teamNames=['الفريق الأول','الفريق الثاني','الفريق الثالث','الفريق الرابع'];
 const teamCount=teamNames.length, quizRounds=5, wordsPerTeam=5;
 const freshTeams=()=>teamNames.map(name=>({name,score:0}));
@@ -214,11 +214,45 @@ function match(){return survey.matches[survey.round]}
 function matchQuestion(){return surveyQuestions[survey.deck[survey.round]]}
 function surveyBank(m){return m.found.reduce((sum,i)=>sum+surveyPoints[i],0)}
 function surveyUpdate(){save();render()}
-function openSurvey(){if(match().phase!=='ready')return;match().phase='faceoff';surveyUpdate()}
-function firstSurveyTeam(team){
+const handSigns=['✊ حجرة','✋ ورقة','✌️ مقص'];
+function openSurvey(){
   const m=match();
-  if(m.phase!=='faceoff'||![2*m.round,2*m.round+1].includes(team))return;
-  m.control=team;m.phase='play';nextSurveyGuess()
+  if(!['ready','draw'].includes(m.phase))return;
+  m.hands=[];m.phase='faceoff';surveyUpdate()
+}
+function showHandsMenu(){
+  const m=match();
+  if(tvMode||m.phase!=='faceoff')return;
+  m.hands??=[];
+  m.phase='pickHand';surveyUpdate()
+}
+function pickHand(sign){
+  const m=match();
+  if(tvMode||m.phase!=='pickHand'||!Number.isInteger(sign)||!handSigns[sign])return;
+  m.hands.push(sign);
+  if(m.hands.length===1)m.phase='faceoff';
+  else{
+    const [first,second]=m.hands;
+    const result=(first-second+3)%3;
+    if(result===0)m.phase='draw';
+    else{m.control=2*m.round+(result===1?0:1);m.phase='starter'}
+  }
+  surveyUpdate()
+}
+function beginSurveyGuesses(){
+  const m=match();
+  if(m.phase!=='starter')return;
+  m.phase='play';nextSurveyGuess()
+}
+function handsContent(m,pair,name){
+  if(m.phase==='faceoff'||m.phase==='pickHand'){
+    const team=pair[m.hands?.length||0];
+    const controls=m.phase==='faceoff'?'<button class="primary host-only" onclick="showHandsMenu()">الجهاز معي — عرض الخيارات</button>':'<div class="buttons host-only">'+handSigns.map((s,i)=>'<button onclick="pickHand('+i+')">'+s+'</button>').join('')+'</div>';
+    return '<h3>دور '+name(team)+'</h3><p>سلّموا الجهاز لممثل الفريق وأوقفوا مشاركة الشاشة وقت الاختيار.</p>'+controls
+  }
+  const reveal=pair.map((t,i)=>name(t)+' اختار '+handSigns[m.hands[i]]).join(' • ');
+  if(m.phase==='draw')return '<div class="answer">'+reveal+' — تعادل</div><button class="primary host-only" onclick="openSurvey()">إعادة حجرة ورقة مقص</button>';
+  return '<div class="answer">'+reveal+'</div><h3>'+name(m.control)+' فاز ويبدأ التخمين</h3><button class="primary host-only" onclick="beginSurveyGuesses()">عرض السؤال وبدء 15 ثانية</button>'
 }
 const guessSeconds=15;
 function resumeSurveyClock(){
@@ -276,9 +310,9 @@ function surveyContent(){
   const m=match(),pair=[2*m.round,2*m.round+1],name=i=>esc(teams[i].name),q=matchQuestion();
   let h=heading('خمّن أشهر الإجابات','مواجهتان • الإجابات والنقاط معدّة للعبة • 15 ثانية لكل إجابة • حتى 50 نقطة لكل مواجهة',['play','steal'].includes(m.phase));
   h+='<h3>المواجهة '+(m.round+1)+' من 2 — '+pair.map(name).join(' ضد ')+'</h3>';
-  if(m.phase==='ready')return h+'<p>اعرض السؤال للفريقين. أول فريق يرفع يده يبدأ التخمين. لكل إجابة 15 ثانية، وانتهاء الوقت يُحسب خطأ. بعد ثلاثة أخطاء، للخصم محاولة واحدة لسرقة النقاط المجمّعة.</p><button class="primary host-only" onclick="openSurvey()">عرض السؤال</button>';
+  if(m.phase==='ready')return h+'<p>كل فريق يختار حجرة أو ورقة أو مقص. الفائز يبدأ التخمين، وبعد ثلاثة أخطاء يحصل الخصم على فرصة السرقة.</p><button class="primary host-only" onclick="openSurvey()">ابدأ حجرة ورقة مقص</button>';
+  if(['faceoff','pickHand','draw','starter'].includes(m.phase))return h+handsContent(m,pair,name);
   h+='<div class="question">'+q[0]+'</div><div class="grid">'+surveyPoints.map((p,i)=>'<div class="tile">'+(m.phase==='done'||m.found.includes(i)?q[i+1][0]+' — '+p+' نقطة':'🔒 إجابة '+(i+1))+'</div>').join('')+'</div>';
-  if(m.phase==='faceoff')return h+'<p>أي فريق رفع يده أول؟</p><div class="buttons host-only">'+pair.map(i=>'<button onclick="firstSurveyTeam('+i+')">'+name(i)+'</button>').join('')+'</div>';
   if(m.notice)h+='<p class="notice">'+m.notice+'</p>';
   if(m.phase==='done')return h+'<div class="answer">'+name(m.winner)+' حصل على '+m.award+' نقطة</div>'+(m.round===0?'<button class="primary host-only" onclick="nextSurvey()">بدء المواجهة الثانية</button>':'<button onclick="go(11)">عرض النتائج</button>');
   const steal=m.phase==='steal';
@@ -304,7 +338,7 @@ $('panel').innerHTML=h;drawTime();if([1,2,3,4,5,6,7,8,9,10].includes(tab)){const
 let soundOn=true,audioCtx=null,tvMode=false;
 try{soundOn=localStorage.getItem('arenaSound')!=='off'}catch(e){}
 const games=[['⚡','سرعة البديهة','٢٠ سؤالًا عن عُمان • متوسط وصعب','#24516b'],['🔴','لغز الكرات','فك التلميحات ورتّب الألوان','#623761'],['🎨','تحدي الصورة','الذاكرة والإبداع بالذكاء الاصطناعي','#805033'],['🔐','افتح الخزنة','اكتشف الرمز السري','#51447e'],['🧠','تحدي الذاكرة','احفظ العناصر قبل اختفائها','#27635d'],['💬','خمّن أشهر الإجابات','مواجهتان • خمس إجابات مخفية','#795a36'],['🎭','التمثيل الصامت','مثّل دون كلام','#684579'],['🔗','اكتشف الرابط','ما العلاقة بين الكلمات؟','#17665a'],['🔠','تحدي الحروف','حرف واحد وخمسة تصنيفات','#286173'],['🚫','الكلمات الممنوعة','اشرح دون الكلمات المحظورة','#843d46']];
-function homeContent(){return `<div class="statusline"><span class="pill">١٠ مسابقات</span><span class="pill">${teams.length} فرق</span><span class="pill">نسخة عائلية 20</span></div><div class="setup"><button class="primary" onclick="newSession()">إنشاء مسابقة جديدة</button><span class="live-note">يمكن تعديل الأسماء أعلى الصفحة. إنشاء مسابقة جديدة يصفّر النقاط.</span></div><div class="game-grid">${games.map((g,i)=>`<button class="game-card" style="--game:${g[3]}" onclick="go(${i+1})"><span class="emoji">${g[0]}</span><strong>${g[1]}</strong><small>${g[2]}</small></button>`).join('')}</div><div class="buttons"><button class="gold" onclick="go(11)">🏆 لوحة النتائج</button><button class="outline" onclick="go(1)">ابدأ اللعب</button></div><p class="live-note">هذه النسخة تعمل من جهاز المقدم. دخول الهواتف المستقلة والمزامنة عبر الإنترنت غير مفعّلين بعد.</p>`}
+function homeContent(){return `<div class="statusline"><span class="pill">١٠ مسابقات</span><span class="pill">${teams.length} فرق</span><span class="pill">نسخة عائلية 21</span></div><div class="setup"><button class="primary" onclick="newSession()">إنشاء مسابقة جديدة</button><span class="live-note">يمكن تعديل الأسماء أعلى الصفحة. إنشاء مسابقة جديدة يصفّر النقاط.</span></div><div class="game-grid">${games.map((g,i)=>`<button class="game-card" style="--game:${g[3]}" onclick="go(${i+1})"><span class="emoji">${g[0]}</span><strong>${g[1]}</strong><small>${g[2]}</small></button>`).join('')}</div><div class="buttons"><button class="gold" onclick="go(11)">🏆 لوحة النتائج</button><button class="outline" onclick="go(1)">ابدأ اللعب</button></div><p class="live-note">هذه النسخة تعمل من جهاز المقدم. دخول الهواتف المستقلة والمزامنة عبر الإنترنت غير مفعّلين بعد.</p>`}
 function newSession(keepNames=false){
   const message=keepNames?'إعادة المسابقة من البداية؟ ستُصفّر نقاط الفرق وتُمسح نتائج الجولات وصور التسليم، وتبقى أسماء الفرق.':'إنشاء مسابقة جديدة؟ سيتم تصفير النقاط ومسح الصور والتخمينات الحالية.';
   if(!confirm(message))return;
