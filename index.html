@@ -18,7 +18,7 @@ nav{grid-template-columns:repeat(4,minmax(0,1fr))}nav button{min-height:58px;tex
 @media(prefers-reduced-motion:no-preference){.game-card{transition:transform .15s,filter .15s}.game-card:active{transform:scale(.98)}}
 
 .secret-placeholder{height:135px;border:1px dashed #5b7292;border-radius:13px;background:#081728;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;margin:12px 0;color:var(--muted)}.secret-placeholder span{font-size:34px}.image-team>button{width:100%;min-height:48px}.submission{margin-top:19px;display:flex;flex-direction:column;gap:8px}.submission label{font-size:14px;color:var(--muted)}.submission input{width:100%}.compare-team{margin:14px 0}.compare-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:center}.compare-pair>div{min-width:0}.compare-photo{width:100%;height:clamp(160px,31vw,360px);object-fit:contain;display:block;border-radius:10px;background:#081421;margin:9px 0}.image-credit{display:block;font-size:11px;line-height:1.6;color:var(--muted)}.image-credit a{color:var(--cyan)}.modal .secret{width:auto;max-width:100%;max-height:65vh;object-fit:contain}.modal section{width:min(1150px,100%)}.tv .submission,.tv .image-team>button{display:none!important}
-.team-progress{margin:16px 0}.turn-active{border:2px solid var(--gold);background:#243653}.turn-title{padding:13px 16px;margin:18px 0;border-right:5px solid var(--accent);background:#243653;border-radius:9px;font-size:20px;font-weight:bold}.round-dots{display:flex;gap:5px;flex-wrap:wrap}.dot{display:grid;place-items:center;border-radius:50%;height:30px;width:30px;background:#23364d;color:var(--muted);font-weight:bold}.dot.win{background:#23665f;color:#fff}.dot.lose{background:#843d46;color:#fff}.team-progress h3{overflow-wrap:anywhere}.safe-feedback{display:grid;gap:8px;padding:12px;margin:12px 0;border:1px solid;border-radius:10px;line-height:1.6}.safe-ok{background:#143c38;border-color:#489b7d;color:#b4f7cc}.safe-bad{background:#432631;border-color:#a35762;color:#ffd0d4}.safe-code{font-size:26px;letter-spacing:3px;color:#fff;font-weight:bold;font-variant-numeric:tabular-nums}.recall-options button{font-size:26px;min-width:54px;min-height:54px}.recall-options button[aria-pressed=true]{background:#23665f;outline:2px solid var(--cyan)}.tv .recall-options button{pointer-events:none}.game-example{margin:12px 0}.game-example summary{cursor:pointer;color:var(--cyan);width:fit-content;padding:8px 0;font-weight:bold}.game-example p{max-width:65ch;margin:5px 0}.game-example details{padding-inline-start:16px;border-inline-start:2px solid var(--line)}.game-example summary:focus-visible{outline:2px solid var(--gold)}@media(prefers-reduced-motion:no-preference){.survey-reveal li{animation:survey-in .25s backwards;animation-delay:var(--delay)}@keyframes survey-in{from{opacity:0}to{opacity:1}}}</style></head><body><main><header><div><div class="eyebrow">مسابقات عائلية • الإصدار 33</div><h1>ساحة التحدي</h1><div style="color:var(--muted)">فكر • تعاون • تنافس</div></div><div class="toolbar"><button class="outline" id="tvButton" onclick="toggleTV()">📺 وضع العرض</button><button class="outline" id="soundButton" onclick="toggleSound()">🔊 الصوت</button><button class="outline" onclick="full()">⛶ ملء الشاشة</button><button class="outline" id="resetPoints" onclick="resetAll()">إعادة النقاط</button><button class="gold host-only" onclick="newSession(true)">إعادة المسابقة من البداية</button></div></header><div class="tv-banner">وضع العرض — لإدارة اللعبة اضغط العودة للتحكم. عند مشاركة شاشة الآيباد يرى الجميع الشاشة نفسها.</div><div class="scores" id="scores"></div><nav id="nav"></nav><section class="panel" id="panel"></section><footer><span>النقاط تُحفظ في هذا المتصفح فقط • مشاركة الهواتف المباشرة غير مفعلة بعد.</span><span>ساحة التحدي / 33</span></footer></main><div class="modal hidden" id="modal"><section id="modalBody"></section></div><script>
+.team-progress{margin:16px 0}.turn-active{border:2px solid var(--gold);background:#243653}.turn-title{padding:13px 16px;margin:18px 0;border-right:5px solid var(--accent);background:#243653;border-radius:9px;font-size:20px;font-weight:bold}.round-dots{display:flex;gap:5px;flex-wrap:wrap}.dot{display:grid;place-items:center;border-radius:50%;height:30px;width:30px;background:#23364d;color:var(--muted);font-weight:bold}.dot.win{background:#23665f;color:#fff}.dot.lose{background:#843d46;color:#fff}.team-progress h3{overflow-wrap:anywhere}.safe-feedback{display:grid;gap:8px;padding:12px;margin:12px 0;border:1px solid;border-radius:10px;line-height:1.6}.safe-ok{background:#143c38;border-color:#489b7d;color:#b4f7cc}.safe-bad{background:#432631;border-color:#a35762;color:#ffd0d4}.safe-code{font-size:26px;letter-spacing:3px;color:#fff;font-weight:bold;font-variant-numeric:tabular-nums}.recall-options button{font-size:26px;min-width:54px;min-height:54px}.recall-options button[aria-pressed=true]{background:#23665f;outline:2px solid var(--cyan)}.tv .recall-options button{pointer-events:none}.game-example{margin:12px 0}.game-example summary{cursor:pointer;color:var(--cyan);width:fit-content;padding:8px 0;font-weight:bold}.game-example p{max-width:65ch;margin:5px 0}.game-example details{padding-inline-start:16px;border-inline-start:2px solid var(--line)}.game-example summary:focus-visible{outline:2px solid var(--gold)}@media(prefers-reduced-motion:no-preference){.survey-reveal li{animation:survey-in .25s backwards;animation-delay:var(--delay)}@keyframes survey-in{from{opacity:0}to{opacity:1}}}</style></head><body><main><header><div><div class="eyebrow">مسابقات عائلية • الإصدار 34</div><h1>ساحة التحدي</h1><div style="color:var(--muted)">فكر • تعاون • تنافس</div></div><div class="toolbar"><button class="outline" id="tvButton" onclick="toggleTV()">📺 وضع العرض</button><button class="outline" id="soundButton" onclick="toggleSound()">🔊 الصوت</button><button class="outline" onclick="full()">⛶ ملء الشاشة</button><button class="outline" id="resetPoints" onclick="resetAll()">إعادة النقاط</button><button class="gold host-only" onclick="newSession(true)">إعادة المسابقة من البداية</button></div></header><div class="tv-banner">وضع العرض — لإدارة اللعبة اضغط العودة للتحكم. عند مشاركة شاشة الآيباد يرى الجميع الشاشة نفسها.</div><div class="scores" id="scores"></div><nav id="nav"></nav><section class="panel" id="panel"></section><footer><span>النقاط تُحفظ في هذا المتصفح فقط • مشاركة الهواتف المباشرة غير مفعلة بعد.</span><span>ساحة التحدي / 34</span></footer></main><div class="modal hidden" id="modal"><section id="modalBody"></section></div><script>
 const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const tabs=['البداية','سرعة البديهة','لغز الكرات','تحدي الصورة','افتح الخزنة','تحدي الذاكرة','خمّن أشهر الإجابات','التمثيل الصامت','اكتشف الرابط','تحدي الحروف','الكلمات الممنوعة','النتائج'];const accents=['#5ee3e1','#f5cf79','#bca5ff','#ff9bad','#92da83','#91b9ff'];const teamNames=['الفريق الأول','الفريق الثاني','الفريق الثالث','الفريق الرابع'];
 const teamCount=teamNames.length, quizRounds=5;
 const freshTeams=()=>teamNames.map(name=>({name,score:0}));
@@ -89,57 +89,45 @@ function exampleGuide(game){
   return '<details class="game-example"><summary>شوف مثال</summary><p>'+esc(example[0])+'</p><details><summary>شوف الحل والشرح</summary><p>'+esc(example[1])+'</p></details></details>'
 }
 function heading(title,sub,timed=true){return `<div class="topline"><div><span class="pill">${tabs[tab]}</span><h2>${title}</h2><p>${sub}</p>${exampleGuide(tab)}</div>${timed?timer():''}</div>`}function go(i){if(tab===1&&quizStarted&&!quizResults[questionIndex]){finishQuiz(-1,true)}if(tab===5&&gameStates[tab]?.some(x=>x.status==='playing'))teamTimeout();if([2,4,7,8,9,10].includes(tab)&&interval)extraTimeout();stop();if(!$('modal').classList.contains('hidden'))closeModal(false);tab=i;shown=false;memoryShown=false;seconds=base=({1:15,2:90,3:300,4:120,5:15,6:0,7:60,8:30,9:60,10:60}[i]||0);if(i===3&&imageRoundStarted){imageRoundEnded=true;seconds=0}navigation();render();if(i===6)resumeSurveyClock()}
-const omanBank=[["متوسط","الجغرافيا","كم عدد محافظات سلطنة عُمان؟","11","9","10","13"],["متوسط","الجغرافيا","أين تقع ولاية خصب؟","مسندم","ظفار","البريمي","الداخلية"],["متوسط","الجغرافيا","ما مركز محافظة شمال الباطنة؟","صحار","الرستاق","بركاء","المصنعة"],["متوسط","الجغرافيا","في أي محافظة تقع ولاية صور؟","جنوب الشرقية","شمال الشرقية","جنوب الباطنة","الظاهرة"],["متوسط","التراث","ما الغرض الأساسي من الأفلاج العُمانية؟","نقل المياه والري","تخزين الحبوب","صناعة السفن","صيد الأسماك"],["متوسط","الطبيعة","أي محافظة تشتهر تاريخيًا باللبان؟","ظفار","البريمي","مسقط","شمال الباطنة"],["متوسط","الجغرافيا","كم بيسة في الريال العُماني الواحد؟","1000","100","500","10000"],["متوسط","السياحة","أين يقع قصر العلم؟","مسقط","صحار","صلالة","خصب"],["متوسط","الجغرافيا","أي ولاية تقع في محافظة جنوب الباطنة؟","الرستاق","صحار","إبراء","عبري"],["متوسط","السياحة","إلى أي ولاية تتبع منطقة وادي شاب؟","صور","نزوى","خصب","صلالة"],["صعب","التراث","أي حصن عُماني أدرج في قائمة التراث العالمي سنة 1987؟","حصن بهلاء","حصن جبرين","حصن نخل","حصن الحزم"],["صعب","الجغرافيا","ما مركز محافظة الوسطى؟","هيماء","الدقم","محوت","الجازر"],["صعب","الجغرافيا","أي ولاية من ولايات محافظة الظاهرة؟","ينقل","سمائل","محضة","بدية"],["صعب","الجغرافيا","أي ولاية من ولايات محافظة مسندم؟","بخاء","مرباط","منح","آدم"],["صعب","التاريخ","أي موقع أثري في ظفار يعرف باسم سمهرم؟","خور روري","بات","العين","بسياء"],["صعب","التاريخ","أي مدينة تاريخية عُمانية تعد مركز محافظة الداخلية؟","نزوى","صور","خصب","الدقم"],["صعب","التراث","في أي عام أدرجت أنظمة الأفلاج العُمانية في قائمة التراث العالمي؟","2006","1995","2014","2020"],["صعب","الجغرافيا","في أي محافظة تقع جزيرة مصيرة إداريًا؟","جنوب الشرقية","الوسطى","مسقط","ظفار"],["صعب","الجغرافيا","أي ولاية تتبع محافظة البريمي؟","محضة","دبا","بدبد","مقشن"],["صعب","الجغرافيا","ما مركز محافظة الظاهرة؟","عبري","ينقل","ضنك","هيماء"],["متوسط","الجغرافيا","أي محافظة تضم وادي بني خالد؟","شمال الشرقية","جنوب الشرقية","الداخلية","الوسطى"],["متوسط","الجغرافيا","أي سلسلة جبلية تضم جبل شمس؟","جبال الحجر","جبال ظفار","جبال مسندم الساحلية","جبل سمحان"],["متوسط","التراث","أي مدينة ساحلية تشتهر بصناعة السفن الخشبية التقليدية؟","صور","نزوى","عبري","إبراء"],["متوسط","الجغرافيا","في أي محافظة تقع ولاية الدقم؟","الوسطى","ظفار","الظاهرة","جنوب الشرقية"],["متوسط","الطبيعة","أي منطقة صحراوية تمتد في ظفار والوسطى؟","الربع الخالي","رمال وهيبة فقط","وادي سمائل","سهل الباطنة"],["صعب","التراث","أي مدينة أثرية عُمانية أدرجت في قائمة التراث العالمي عام 2018؟","قلهات","صحار","مرباط","الرستاق"],["صعب","التراث","في أي عام أدرجت مواقع بات والخطم والعين في قائمة التراث العالمي؟","1988","1987","2000","2018"],["صعب","التراث","في أي عام أدرجت أرض اللبان في قائمة التراث العالمي؟","2000","1988","2006","2018"],["صعب","الجغرافيا","أي زوج من المحافظات يطل على بحر العرب؟","الوسطى وظفار","الظاهرة والبريمي","الداخلية ومسقط","شمال الباطنة ومسندم"],["صعب","الجغرافيا","أي ولايتين تتبعان محافظة جنوب الشرقية؟","جعلان بني بو حسن ومصيرة","بدية ووادي بني خالد","سمائل وإزكي","ينقل وضنك"]];
-omanBank.push(
-  ['متوسط','الجغرافيا','ما عاصمة سلطنة عُمان؟','مسقط','نزوى','صحار','صلالة'],
-  ['متوسط','الجغرافيا','أي مدينة هي مركز محافظة ظفار؟','صلالة','صور','خصب','الرستاق'],
-  ['متوسط','الجغرافيا','ما العملة الرسمية في سلطنة عُمان؟','الريال العُماني','الدينار العُماني','الدرهم العُماني','الجنيه العُماني'],
-  ['متوسط','الجغرافيا','أي دولة تجاور سلطنة عُمان برًا؟','اليمن','البحرين','قطر','الأردن'],
-  ['متوسط','التراث','أي سلاح تقليدي يظهر في شعار سلطنة عُمان؟','الخنجر','القوس','الرمح','الدرع'],
-  ['صعب','الجغرافيا','أي ولاية تتبع محافظة الداخلية؟','بهلاء','لوى','جعلان بني بو علي','شليم وجزر الحلانيات'],
-  ['صعب','الجغرافيا','إلى أي محافظة تتبع ولاية لوى؟','شمال الباطنة','جنوب الباطنة','الداخلية','مسندم'],
-  ['صعب','الجغرافيا','إلى أي محافظة تتبع ولاية مقشن؟','ظفار','الوسطى','الظاهرة','شمال الشرقية'],
-  ['صعب','الجغرافيا','أي ولاية تقع في محافظة الوسطى؟','محوت','مرباط','بدبد','ضنك'],
-  ['صعب','الجغرافيا','إلى أي محافظة تتبع ولاية ضنك؟','الظاهرة','البريمي','الداخلية','شمال الباطنة']
-);
 function shuffled(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 let quizLevel='الكل',quizResults=[],quizStarted=false,quizComplete=false;
-const generalBank=[
-  ["متوسط","علوم","أي عضو يضخ الدم إلى الرئتين؟","القلب","الكبد","الحجاب الحاجز","الكلية"],
-  ["متوسط","جغرافيا","أي بحر يفصل شمال أفريقيا عن جنوب أوروبا؟","المتوسط","الأحمر","العربي","الأسود"],
-  ["متوسط","حساب","كتاب من 120 صفحة، قرأت ربعه. كم صفحة بقيت؟","90","30","60","100"],
-  ["متوسط","لغة","أي كلمة جمع تكسير؟","مفاتيح","مهندسون","معلمات","لاعبان"],
-  ["متوسط","علوم","لماذا يبدو القمر مضيئًا؟","يعكس ضوء الشمس","يحترق سطحه","يعكس ضوء النجوم فقط","ينتج الضوء من داخله"],
-  ["متوسط","حساب","ثلاثة أرباع الساعة تساوي كم دقيقة؟","45","30","35","50"],
-  ["متوسط","جغرافيا","أي مدينة يمر بها نهر دجلة؟","بغداد","القاهرة","دمشق","عمّان"],
-  ["متوسط","علوم","أي أداة تقيس الضغط الجوي؟","البارومتر","الترمومتر","البوصلة","مقياس المطر"],
-  ["متوسط","لغة","أي جملة فيها تشبيه؟","صوته كالرعد","ارتفع صوته","سمعت صوته","انقطع صوته"],
-  ["متوسط","منطق","ما العدد التالي في النمط 3، 6، 12، 24؟","48","30","36","42"],
-  ["متوسط","علوم","في أي طبقة من الأرض نعيش؟","القشرة","الوشاح","اللب الخارجي","اللب الداخلي"],
-  ["متوسط","حساب","سعر سلعة 80 ريالًا وخُفّض ربع سعرها. كم تدفع؟","60","20","40","75"],
-  ["صعب","منطق","تجاوزت المتسابق صاحب المركز الثاني. في أي مركز أصبحت؟","الثاني","الأول","الثالث","الرابع"],
-  ["صعب","حساب","متوسط ثلاثة أعداد هو 8. إذا كان اثنان منها 5 و9، فما الثالث؟","10","8","12","14"],
-  ["صعب","علوم","أي زوج من الكواكب لا يملك أقمارًا طبيعية؟","عطارد والزهرة","الأرض والمريخ","الزهرة والمريخ","عطارد والأرض"],
-  ["صعب","جغرافيا","أي خط وهمي يمر بالقارات الأفريقية والآسيوية والأمريكية الجنوبية؟","خط الاستواء","مدار السرطان","مدار الجدي","خط غرينتش"],
-  ["صعب","حساب","إذا كان اليوم الثلاثاء، فأي يوم يكون بعد 10 أيام؟","الجمعة","الخميس","السبت","الأحد"],
-  ["صعب","منطق","معك 4 مفاتيح مختلفة، واحد فقط يفتح الباب. كم مفتاحًا خاطئًا قد تجرّب قبل الصحيح؟","3 كحد أقصى","2 كحد أقصى","4 كحد أقصى","1 كحد أقصى"],
-  ["صعب","علوم","لماذا نرى البرق قبل أن نسمع الرعد؟","الضوء أسرع من الصوت","الصوت أسرع من الضوء","الغيوم توقف الصوت تمامًا","البرق أقرب دائمًا"],
-  ["صعب","حساب","مستطيل محيطه 30 مترًا وطوله 9 أمتار. كم عرضه؟","6 أمتار","12 مترًا","15 مترًا","21 مترًا"],
-  ["صعب","جغرافيا","إذا عبرت قناة بنما من الأطلسي، إلى أي محيط تصل؟","الهادئ","الهندي","المتجمد الشمالي","الجنوبي"],
-  ["صعب","علوم","لو حملت حقيبتك إلى القمر، أي عبارة صحيحة؟","كتلتها ثابتة ووزنها يقل","كتلتها ووزنها ثابتان","كتلتها تقل ووزنها ثابت","كتلتها تزيد ووزنها يقل"],
-  ["صعب","حساب","في كيس 3 كرات حمراء وكرتان زرقاوان. ما احتمال سحب كرة زرقاء عشوائيًا؟","2 من 5","3 من 5","1 من 2","2 من 3"],
-  ["صعب","منطق","ساعة تتأخر دقيقتين كل ساعة. كم دقيقة تتأخر خلال 6 ساعات؟","12","6","8","16"]
-];
-function buildQuestions(){
-  const schedule=[[generalBank,'متوسط'],[omanBank,'متوسط'],[generalBank,'متوسط'],[omanBank,'صعب'],[generalBank,'صعب']];
-  const decks=new Map();
-  for(const bank of [omanBank,generalBank]){
-    decks.set(bank,Object.fromEntries(['متوسط','صعب'].map(level=>[level,shuffled(bank.filter(q=>q[0]===level))])));
+// Each round draws four variants of one task, one per team.
+function numericQuestion(prompt,answer,step=1){
+  return [prompt,...[answer,answer-step,answer+step,answer+2*step].map(String)]
+}
+function quizRoundPool(round,hard){
+  const numbers=shuffled([4,5,6,7,8,9]);
+  switch(round){
+    case 0:return ['الأنماط',numbers.map(n=>hard
+      ?numericQuestion('ما العدد التالي؟ '+[n,n+2,n+6,n+12].join('، '),n+20,2)
+      :numericQuestion('ما العدد التالي؟ '+[n,n+4,n+8,n+12].join('، '),n+16,2))];
+    case 1:{
+      const places=hard?[['لوى','شمال الباطنة'],['ضنك','الظاهرة'],['محوت','الوسطى'],['مقشن','ظفار'],['محضة','البريمي'],['بخاء','مسندم']]
+        :[['خصب','مسندم'],['صلالة','ظفار'],['نزوى','الداخلية'],['صحار','شمال الباطنة'],['صور','جنوب الشرقية'],['عبري','الظاهرة']];
+      return ['جغرافيا عُمان',places.map(([place,region])=>['في أي محافظة عُمانية تقع ولاية '+place+'؟',region,...shuffled(places.map(p=>p[1]).filter(v=>v!==region)).slice(0,3)])]
+    }
+    case 2:{
+      const words=hard?[['وجيز','مختصر','غامض','مطوّل','مؤجّل'],['شاسع','فسيح','محدود','وعر','مرتفع'],['جليّ','واضح','عميق','دقيق','مخفي'],['نادر','قليل الوجود','مجهول','قديم','ممنوع'],['متين','صلب','ثقيل','ناعم','حادّ']]
+        :[['هادئ','صاخب','ساكن','بارد','بعيد'],['شجاع','جبان','حزين','بطيء','غاضب'],['كريم','بخيل','فقير','غني','صبور'],['متفائل','متشائم','متردد','مندهش','مستعجل'],['واضح','غامض','بعيد','صعب','غريب']];
+      return ['اللغة',words.map(([word,...answers])=>[(hard?'ما أقرب معنى لكلمة «':'ما عكس كلمة «')+word+'»؟',...answers])]
+    }
+    case 3:return ['العملة العُمانية',numbers.map(n=>hard
+      ?numericQuestion('معك ريال عُماني واشتريت قطعتين، سعر الواحدة '+(n*25)+' بيسة. كم بيسة بقيت؟',1000-2*n*25,50)
+      :numericQuestion('كم بيسة في '+n+' ريالات عُمانية ونصف ريال؟',n*1000+500,500))];
+    default:return ['الحساب الذهني',numbers.map(n=>hard
+      ?numericQuestion('متوسط ثلاثة أعداد هو '+n+'. اثنان منها '+(n-2)+' و'+(n+1)+'. ما الثالث؟',n+1)
+      :numericQuestion('معك '+(n*4)+' بطاقة. أعطيت ربعها لصديق. كم بطاقة بقيت؟',n*3,2))];
   }
-  return schedule.flatMap(([bank,level])=>decks.get(bank)[quizLevel==='الكل'?level:quizLevel].splice(0,teamCount)).map(q=>{
-    const options=shuffled(q.slice(3));
-    return [q[2],options,options.indexOf(q[3]),q[0],q[1]];
-  });
+}
+function buildQuestions(){
+  return Array.from({length:quizRounds},(_,round)=>{
+    const hard=quizLevel==='صعب'||(quizLevel==='الكل'&&round>=3);
+    const [topic,pool]=quizRoundPool(round,hard);
+    return shuffled(pool).slice(0,teamCount).map(([prompt,answer,...others])=>{
+      const options=shuffled([answer,...others]);
+      return [prompt,options,options.indexOf(answer),hard?'صعب':'متوسط',topic]
+    })
+  }).flat()
 }
 let questions=buildQuestions();
 function resetQuizState(){questions=buildQuestions();questionIndex=0;quizResults=[];quizStarted=false;quizComplete=false;shown=false;setTime(15)}
@@ -434,8 +422,8 @@ $('panel').innerHTML=h;drawTime();if([1,2,3,4,5,6,7,8,9,10].includes(tab)){const
 
 let soundOn=true,audioCtx=null,tvMode=false;
 try{soundOn=localStorage.getItem('arenaSound')!=='off'}catch(e){}
-const games=[['⚡','سرعة البديهة','٢٠ سؤالًا عن عُمان والعلوم والثقافة العامة','#24516b'],['🔴','لغز الكرات','فك التلميحات ورتّب الألوان','#623761'],['🎨','تحدي الصورة','الذاكرة والإبداع بالذكاء الاصطناعي','#805033'],['🔐','افتح الخزنة','اكتشف الرمز السري','#51447e'],['🧠','تحدي الذاكرة','احفظ العناصر قبل اختفائها','#27635d'],['💬','خمّن أشهر الإجابات','مواجهتان • ثماني خانات للإجابات','#795a36'],['🎭','التمثيل الصامت','مثّل دون كلام','#684579'],['🔗','اكتشف الرابط','ما العلاقة بين الكلمات؟','#17665a'],['🔠','تحدي الحروف','حرف واحد وخمسة تصنيفات','#286173'],['🚫','الكلمات الممنوعة','اشرح دون الكلمات المحظورة','#843d46']];
-function homeContent(){return `<div class="statusline"><span class="pill">١٠ مسابقات</span><span class="pill">${teams.length} فرق</span><span class="pill">نسخة عائلية 33</span></div><div class="setup"><button class="primary" onclick="newSession()">إنشاء مسابقة جديدة</button><span class="live-note">يمكن تعديل الأسماء أعلى الصفحة. إنشاء مسابقة جديدة يصفّر النقاط.</span></div><div class="game-grid">${games.map((g,i)=>`<button class="game-card" style="--game:${g[3]}" onclick="go(${i+1})"><span class="emoji">${g[0]}</span><strong>${g[1]}</strong><small>${g[2]}</small></button>`).join('')}</div><div class="buttons"><button class="gold" onclick="go(11)">🏆 لوحة النتائج</button><button class="outline" onclick="go(1)">ابدأ اللعب</button></div><p class="live-note">هذه النسخة تعمل من جهاز المقدم. دخول الهواتف المستقلة والمزامنة عبر الإنترنت غير مفعّلين بعد.</p>`}
+const games=[['⚡','سرعة البديهة','٢٠ سؤالًا عن عُمان واللغة والمنطق والحساب','#24516b'],['🔴','لغز الكرات','فك التلميحات ورتّب الألوان','#623761'],['🎨','تحدي الصورة','الذاكرة والإبداع بالذكاء الاصطناعي','#805033'],['🔐','افتح الخزنة','اكتشف الرمز السري','#51447e'],['🧠','تحدي الذاكرة','احفظ العناصر قبل اختفائها','#27635d'],['💬','خمّن أشهر الإجابات','مواجهتان • ثماني خانات للإجابات','#795a36'],['🎭','التمثيل الصامت','مثّل دون كلام','#684579'],['🔗','اكتشف الرابط','ما العلاقة بين الكلمات؟','#17665a'],['🔠','تحدي الحروف','حرف واحد وخمسة تصنيفات','#286173'],['🚫','الكلمات الممنوعة','اشرح دون الكلمات المحظورة','#843d46']];
+function homeContent(){return `<div class="statusline"><span class="pill">١٠ مسابقات</span><span class="pill">${teams.length} فرق</span><span class="pill">نسخة عائلية 34</span></div><div class="setup"><button class="primary" onclick="newSession()">إنشاء مسابقة جديدة</button><span class="live-note">يمكن تعديل الأسماء أعلى الصفحة. إنشاء مسابقة جديدة يصفّر النقاط.</span></div><div class="game-grid">${games.map((g,i)=>`<button class="game-card" style="--game:${g[3]}" onclick="go(${i+1})"><span class="emoji">${g[0]}</span><strong>${g[1]}</strong><small>${g[2]}</small></button>`).join('')}</div><div class="buttons"><button class="gold" onclick="go(11)">🏆 لوحة النتائج</button><button class="outline" onclick="go(1)">ابدأ اللعب</button></div><p class="live-note">هذه النسخة تعمل من جهاز المقدم. دخول الهواتف المستقلة والمزامنة عبر الإنترنت غير مفعّلين بعد.</p>`}
 function newSession(keepNames=false){
   const message=keepNames?'إعادة المسابقة من البداية؟ ستُصفّر نقاط الفرق وتُمسح نتائج الجولات وصور التسليم، وتبقى أسماء الفرق.':'إنشاء مسابقة جديدة؟ سيتم تصفير النقاط ومسح الصور والتخمينات الحالية.';
   if(!confirm(message))return;
