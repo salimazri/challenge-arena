@@ -18,7 +18,7 @@ nav{grid-template-columns:repeat(4,minmax(0,1fr))}nav button{min-height:58px;tex
 @media(prefers-reduced-motion:no-preference){.game-card{transition:transform .15s,filter .15s}.game-card:active{transform:scale(.98)}}
 
 .secret-placeholder{height:135px;border:1px dashed #5b7292;border-radius:13px;background:#081728;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;margin:12px 0;color:var(--muted)}.secret-placeholder span{font-size:34px}.image-team>button{width:100%;min-height:48px}.submission{margin-top:19px;display:flex;flex-direction:column;gap:8px}.submission label{font-size:14px;color:var(--muted)}.submission input{width:100%}.compare-team{margin:14px 0}.compare-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:center}.compare-pair>div{min-width:0}.compare-photo{width:100%;height:clamp(160px,31vw,360px);object-fit:contain;display:block;border-radius:10px;background:#081421;margin:9px 0}.image-credit{display:block;font-size:11px;line-height:1.6;color:var(--muted)}.image-credit a{color:var(--cyan)}.modal .secret{width:auto;max-width:100%;max-height:65vh;object-fit:contain}.modal section{width:min(1150px,100%)}.tv .submission,.tv .image-team>button{display:none!important}
-.team-progress{margin:16px 0}.turn-active{border:2px solid var(--gold);background:#243653}.turn-title{padding:13px 16px;margin:18px 0;border-right:5px solid var(--accent);background:#243653;border-radius:9px;font-size:20px;font-weight:bold}.round-dots{display:flex;gap:5px;flex-wrap:wrap}.dot{display:grid;place-items:center;border-radius:50%;height:30px;width:30px;background:#23364d;color:var(--muted);font-weight:bold}.dot.win{background:#23665f;color:#fff}.dot.lose{background:#843d46;color:#fff}.team-progress h3{overflow-wrap:anywhere}.safe-feedback{display:grid;gap:8px;padding:12px;margin:12px 0;border:1px solid;border-radius:10px;line-height:1.6}.safe-ok{background:#143c38;border-color:#489b7d;color:#b4f7cc}.safe-bad{background:#432631;border-color:#a35762;color:#ffd0d4}.safe-code{font-size:26px;letter-spacing:3px;color:#fff;font-weight:bold;font-variant-numeric:tabular-nums}.recall-options button{font-size:26px;min-width:54px;min-height:54px}.recall-options button[aria-pressed=true]{background:#23665f;outline:2px solid var(--cyan)}.tv .recall-options button{pointer-events:none}.game-example{margin:12px 0}.game-example summary{cursor:pointer;color:var(--cyan);width:fit-content;padding:8px 0;font-weight:bold}.game-example p{max-width:65ch;margin:5px 0}.game-example details{padding-inline-start:16px;border-inline-start:2px solid var(--line)}.game-example summary:focus-visible{outline:2px solid var(--gold)}@media(prefers-reduced-motion:no-preference){.survey-reveal li{animation:survey-in .25s backwards;animation-delay:var(--delay)}@keyframes survey-in{from{opacity:0}to{opacity:1}}}</style></head><body><main><header><div><div class="eyebrow">مسابقات عائلية • الإصدار 35</div><h1>ساحة التحدي</h1><div style="color:var(--muted)">فكر • تعاون • تنافس</div></div><div class="toolbar"><button class="outline" id="tvButton" onclick="toggleTV()">📺 وضع العرض</button><button class="outline" id="soundButton" onclick="toggleSound()">🔊 الصوت</button><button class="outline" onclick="full()">⛶ ملء الشاشة</button><button class="outline" id="resetPoints" onclick="resetAll()">إعادة النقاط</button><button class="gold host-only" onclick="newSession(true)">إعادة المسابقة من البداية</button></div></header><div class="tv-banner">وضع العرض — لإدارة اللعبة اضغط العودة للتحكم. عند مشاركة شاشة الآيباد يرى الجميع الشاشة نفسها.</div><div class="scores" id="scores"></div><nav id="nav"></nav><section class="panel" id="panel"></section><footer><span>النقاط تُحفظ في هذا المتصفح فقط • مشاركة الهواتف المباشرة غير مفعلة بعد.</span><span>ساحة التحدي / 35</span></footer></main><div class="modal hidden" id="modal"><section id="modalBody"></section></div><script>
+.team-progress{margin:16px 0}.turn-active{border:2px solid var(--gold);background:#243653}.turn-title{padding:13px 16px;margin:18px 0;border-right:5px solid var(--accent);background:#243653;border-radius:9px;font-size:20px;font-weight:bold}.round-dots{display:flex;gap:5px;flex-wrap:wrap}.dot{display:grid;place-items:center;border-radius:50%;height:30px;width:30px;background:#23364d;color:var(--muted);font-weight:bold}.dot.win{background:#23665f;color:#fff}.dot.lose{background:#843d46;color:#fff}.team-progress h3{overflow-wrap:anywhere}.safe-feedback{display:grid;gap:8px;padding:12px;margin:12px 0;border:1px solid;border-radius:10px;line-height:1.6}.safe-ok{background:#143c38;border-color:#489b7d;color:#b4f7cc}.safe-bad{background:#432631;border-color:#a35762;color:#ffd0d4}.safe-code{font-size:26px;letter-spacing:3px;color:#fff;font-weight:bold;font-variant-numeric:tabular-nums}.recall-options button{font-size:26px;min-width:54px;min-height:54px}.recall-options button[aria-pressed=true]{background:#23665f;outline:2px solid var(--cyan)}.tv .recall-options button{pointer-events:none}.game-example{margin:12px 0}.game-example summary{cursor:pointer;color:var(--cyan);width:fit-content;padding:8px 0;font-weight:bold}.game-example p{max-width:65ch;margin:5px 0}.game-example details{padding-inline-start:16px;border-inline-start:2px solid var(--line)}.game-example summary:focus-visible{outline:2px solid var(--gold)}@media(prefers-reduced-motion:no-preference){.survey-reveal li{animation:survey-in .25s backwards;animation-delay:var(--delay)}@keyframes survey-in{from{opacity:0}to{opacity:1}}}</style></head><body><main><header><div><div class="eyebrow">مسابقات عائلية • الإصدار 36</div><h1>ساحة التحدي</h1><div style="color:var(--muted)">فكر • تعاون • تنافس</div></div><div class="toolbar"><button class="outline" id="tvButton" onclick="toggleTV()">📺 وضع العرض</button><button class="outline" id="soundButton" onclick="toggleSound()">🔊 الصوت</button><button class="outline" onclick="full()">⛶ ملء الشاشة</button><button class="outline" id="resetPoints" onclick="resetAll()">إعادة النقاط</button><button class="gold host-only" onclick="newSession(true)">إعادة المسابقة من البداية</button></div></header><div class="tv-banner">وضع العرض — لإدارة اللعبة اضغط العودة للتحكم. عند مشاركة شاشة الآيباد يرى الجميع الشاشة نفسها.</div><div class="scores" id="scores"></div><nav id="nav"></nav><section class="panel" id="panel"></section><footer><span>النقاط تُحفظ في هذا المتصفح فقط • مشاركة الهواتف المباشرة غير مفعلة بعد.</span><span>ساحة التحدي / 36</span></footer></main><div class="modal hidden" id="modal"><section id="modalBody"></section></div><script>
 const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const tabs=['البداية','سرعة البديهة','لغز الكرات','تحدي الصورة','افتح الخزنة','تحدي الذاكرة','خمّن أشهر الإجابات','التمثيل الصامت','اكتشف الرابط','تحدي الحروف','الكلمات الممنوعة','النتائج'];const accents=['#5ee3e1','#f5cf79','#bca5ff','#ff9bad','#92da83','#91b9ff'];const teamNames=['الفريق الأول','الفريق الثاني','الفريق الثالث','الفريق الرابع'];
 const teamCount=teamNames.length, quizRounds=5;
 const freshTeams=()=>teamNames.map(name=>({name,score:0}));
@@ -90,69 +90,64 @@ function exampleGuide(game){
 }
 function heading(title,sub,timed=true){return `<div class="topline"><div><span class="pill">${tabs[tab]}</span><h2>${title}</h2><p>${sub}</p>${exampleGuide(tab)}</div>${timed?timer():''}</div>`}function go(i){if(tab===1&&quizStarted&&!quizResults[questionIndex]){finishQuiz(-1,true)}if(tab===5&&gameStates[tab]?.some(x=>x.status==='playing'))teamTimeout();if([2,4,7,8,9,10].includes(tab)&&interval)extraTimeout();stop();if(!$('modal').classList.contains('hidden'))closeModal(false);tab=i;shown=false;memoryShown=false;seconds=base=({1:15,2:90,3:300,4:120,5:15,6:0,7:60,8:30,9:60,10:60}[i]||0);if(i===3&&imageRoundStarted){imageRoundEnded=true;seconds=0}navigation();render();if(i===6)resumeSurveyClock()}
 function shuffled(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-let quizLevel='الكل',quizResults=[],quizStarted=false,quizComplete=false;
+let quizResults=[],quizStarted=false,quizComplete=false;
 // Each round draws four variants of one task, one per team.
-function numericQuestion(prompt,answer,step=1){
-  return [prompt,...[answer,answer-step,answer+step,answer+2*step].map(String)]
-}
-function quizRoundPool(round,hard){
-  const numbers=shuffled([4,5,6,7,8,9]);
-  switch(round){
-    case 0:{
-      const groups=[['مريم','نورة','سارة','هند'],['سالم','خالد','علي','مازن'],['ريم','منى','هدى','أمل'],['راشد','عمر','ناصر','سعيد'],['ليلى','مها','وفاء','عبير'],['حمد','بدر','فهد','أنس']];
-      const scenarios=groups.map(names=>{
-        const order=shuffled(names);
-        const [first,middle,last]=order;
-        const askFirst=Math.random()<0.5;
-        if(hard){
-          const fourth=order[3];
-          const clues=shuffled([first+' قبل '+middle,middle+' قبل '+last,last+' قبل '+fourth]);
-          const position=askFirst?1:2;
-          return ['في سباق، '+clues.join('، ')+'. من في المركز '+(askFirst?'الثاني':'الثالث')+'؟',order[position],...order.filter((_,i)=>i!==position)]
-        }
-        const clues=shuffled([middle+' بعد '+first,middle+' قبل '+last]);
-        const answer=askFirst?first:last;
-        return ['ثلاثة في طابور. '+clues.join('، ')+'. من '+(askFirst?'أول':'آخر')+' الطابور؟',answer,...order.slice(0,3).filter(name=>name!==answer),'المعلومات لا تكفي']
-      });
-      return ['الاستنتاج',scenarios]
-    }
-    case 1:{
-      const places=hard?[['لوى','شمال الباطنة'],['ضنك','الظاهرة'],['محوت','الوسطى'],['مقشن','ظفار'],['محضة','البريمي'],['بخاء','مسندم']]
-        :[['خصب','مسندم'],['صلالة','ظفار'],['نزوى','الداخلية'],['صحار','شمال الباطنة'],['صور','جنوب الشرقية'],['عبري','الظاهرة']];
-      return ['جغرافيا عُمان',places.map(([place,region])=>['في أي محافظة عُمانية تقع ولاية '+place+'؟',region,...shuffled(places.map(p=>p[1]).filter(v=>v!==region)).slice(0,3)])]
-    }
-    case 2:{
-      const words=hard?[['وجيز','مختصر','غامض','مطوّل','مؤجّل'],['شاسع','فسيح','محدود','وعر','مرتفع'],['جليّ','واضح','عميق','دقيق','مخفي'],['نادر','قليل الوجود','مجهول','قديم','ممنوع'],['متين','صلب','ثقيل','ناعم','حادّ']]
-        :[['هادئ','صاخب','ساكن','بارد','بعيد'],['شجاع','جبان','حزين','بطيء','غاضب'],['كريم','بخيل','فقير','غني','صبور'],['متفائل','متشائم','متردد','مندهش','مستعجل'],['واضح','غامض','بعيد','صعب','غريب']];
-      return ['اللغة',words.map(([word,...answers])=>[(hard?'ما أقرب معنى لكلمة «':'ما عكس كلمة «')+word+'»؟',...answers])]
-    }
-    case 3:return ['العملة العُمانية',numbers.map(n=>hard
-      ?numericQuestion('معك ريال عُماني واشتريت قطعتين، سعر الواحدة '+(n*25)+' بيسة. كم بيسة بقيت؟',1000-2*n*25,50)
-      :numericQuestion('كم بيسة في '+n+' ريالات عُمانية ونصف ريال؟',n*1000+500,500))];
-    default:return ['الحساب الذهني',numbers.map(n=>hard
-      ?numericQuestion('متوسط ثلاثة أعداد هو '+n+'. اثنان منها '+(n-2)+' و'+(n+1)+'. ما الثالث؟',n+1)
-      :numericQuestion('معك '+(n*4)+' بطاقة. أعطيت ربعها لصديق. كم بطاقة بقيت؟',n*3,2))];
-  }
-}
+const quizGroups=[
+  {topic:"استنتاج الطابور",items:[
+    [138,"ثلاثة في طابور. نورة بعد مريم، نورة قبل سارة. من آخر الطابور؟","سارة","مريم","نورة","المعلومات لا تكفي"],
+    [139,"ثلاثة في طابور. خالد بعد سالم، خالد قبل علي. من أول الطابور؟","سالم","خالد","علي","المعلومات لا تكفي"],
+    [140,"ثلاثة في طابور. منى بعد ريم، منى قبل هدى. من آخر الطابور؟","هدى","ريم","منى","المعلومات لا تكفي"],
+    [141,"ثلاثة في طابور. عمر بعد راشد، عمر قبل ناصر. من أول الطابور؟","راشد","عمر","ناصر","المعلومات لا تكفي"],
+    [142,"ثلاثة في طابور. مها بعد ليلى، مها قبل وفاء. من أول الطابور؟","ليلى","مها","وفاء","المعلومات لا تكفي"],
+    [143,"ثلاثة في طابور. بدر بعد حمد، بدر قبل فهد. من آخر الطابور؟","فهد","حمد","بدر","المعلومات لا تكفي"]
+  ]},
+  {topic:"عُمان",items:[
+    [16,"كم عدد محافظات سلطنة عُمان؟","11","9","10","13"],
+    [19,"في أي محافظة تقع ولاية صور؟","جنوب الشرقية","شمال الشرقية","جنوب الباطنة","الظاهرة"],
+    [26,"أي حصن عُماني أدرج في قائمة التراث العالمي سنة 1987؟","حصن بهلاء","حصن جبرين","حصن نخل","حصن الحزم"],
+    [32,"في أي عام أدرجت أنظمة الأفلاج العُمانية في قائمة التراث العالمي؟","2006","1995","2014","2020"],
+    [37,"أي محافظة تضم وادي بني خالد؟","شمال الشرقية","جنوب الشرقية","الداخلية","الوسطى"],
+    [42,"أي مدينة أثرية عُمانية أدرجت في قائمة التراث العالمي عام 2018؟","قلهات","صحار","مرباط","الرستاق"],
+    [45,"أي زوج من المحافظات يطل على بحر العرب؟","الوسطى وظفار","الظاهرة والبريمي","الداخلية ومسقط","شمال الباطنة ومسندم"],
+    [46,"أي ولايتين تتبعان محافظة جنوب الشرقية؟","جعلان بني بو حسن ومصيرة","بدية ووادي بني خالد","سمائل وإزكي","ينقل وضنك"]
+  ]},
+  {topic:"معلومات عامة وحساب",items:[
+    [5,"كم ثانية في خمس دقائق؟","300","150","250","500"],
+    [63,"أي أداة تقيس الضغط الجوي؟","البارومتر","الترمومتر","البوصلة","مقياس المطر"],
+    [65,"ما العدد التالي في النمط 3، 6، 12، 24؟","48","30","36","42"],
+    [68,"تجاوزت المتسابق صاحب المركز الثاني. في أي مركز أصبحت؟","الثاني","الأول","الثالث","الرابع"],
+    [77,"لو حملت حقيبتك إلى القمر، أي عبارة صحيحة؟","كتلتها ثابتة ووزنها يقل","كتلتها ووزنها ثابتان","كتلتها تقل ووزنها ثابت","كتلتها تزيد ووزنها يقل"],
+    [78,"في كيس 3 كرات حمراء وكرتان زرقاوان. ما احتمال سحب كرة زرقاء عشوائيًا؟","2 من 5","3 من 5","1 من 2","2 من 3"]
+  ]},
+  {topic:"الأنماط",items:[
+    [88,"ما العدد التالي؟ 6، 8، 12، 18","26","24","28","30"],
+    [89,"ما العدد التالي؟ 7، 9، 13، 19","27","25","29","31"],
+    [90,"ما العدد التالي؟ 8، 10، 14، 20","28","26","30","32"],
+    [91,"ما العدد التالي؟ 9، 11، 15، 21","29","27","31","33"]
+  ]},
+  {topic:"ترتيب السباق",items:[
+    [144,"في سباق، مريم قبل نورة، نورة قبل سارة، سارة قبل هند. من في المركز الثالث؟","سارة","مريم","نورة","هند"],
+    [145,"في سباق، سالم قبل خالد، خالد قبل علي، علي قبل مازن. من في المركز الثالث؟","علي","سالم","خالد","مازن"],
+    [146,"في سباق، ريم قبل منى، منى قبل هدى، هدى قبل أمل. من في المركز الثالث؟","هدى","ريم","منى","أمل"],
+    [147,"في سباق، راشد قبل عمر، عمر قبل ناصر، ناصر قبل سعيد. من في المركز الثالث؟","ناصر","راشد","عمر","سعيد"],
+    [148,"في سباق، ليلى قبل مها، مها قبل وفاء، وفاء قبل عبير. من في المركز الثاني؟","مها","ليلى","وفاء","عبير"],
+    [149,"في سباق، حمد قبل بدر، بدر قبل فهد، فهد قبل أنس. من في المركز الثالث؟","فهد","حمد","بدر","أنس"]
+  ]}
+];
 function buildQuestions(){
-  return Array.from({length:quizRounds},(_,round)=>{
-    const hard=quizLevel==='صعب'||(quizLevel==='الكل'&&round>=3);
-    const [topic,pool]=quizRoundPool(round,hard);
-    return shuffled(pool).slice(0,teamCount).map(([prompt,answer,...others])=>{
-      const options=shuffled([answer,...others]);
-      return [prompt,options,options.indexOf(answer),hard?'صعب':'متوسط',topic]
-    })
-  }).flat()
+  return quizGroups.flatMap(({topic,items})=>shuffled(items).slice(0,teamCount).map(([,prompt,answer,...others])=>{
+    const options=shuffled([answer,...others]);
+    return [prompt,options,options.indexOf(answer),'',topic];
+  }));
 }
 let questions=buildQuestions();
 function resetQuizState(){questions=buildQuestions();questionIndex=0;quizResults=[];quizStarted=false;quizComplete=false;shown=false;setTime(15)}
-function changeQuizLevel(v){if(quizResults.length||quizStarted){if(!confirm('تغيير المستوى يبدأ جولة جديدة، والنقاط السابقة تبقى.')){render();return}}quizLevel=v;resetQuizState();render()}
 function restartQuiz(){if((quizResults.length||quizStarted)&&!confirm('بدء جولة جديدة؟ النقاط السابقة تبقى.'))return;resetQuizState();render()}
 function startQuiz(){if(quizComplete||quizResults[questionIndex]||quizStarted)return;quizStarted=true;setTime(15);render();start()}
 function finishQuiz(i,timeout=false){if(!quizStarted||quizResults[questionIndex]||quizComplete)return;const correct=!timeout&&i===questions[questionIndex][2];quizResults[questionIndex]={choice:i,correct,timeout};stop();if(correct)add(questionIndex%teamCount,10);playTone(correct?'good':'bad');render()}
 function quizAnswer(i){finishQuiz(i)}
 function nextQuestion(){if(!quizResults[questionIndex])return;if(questionIndex===questions.length-1){quizComplete=true;stop();render();return}questionIndex++;quizStarted=false;shown=false;setTime(15);render()}
-function quizContent(){const q=questions[questionIndex],t=questionIndex%teamCount,result=quizResults[questionIndex],round=Math.floor(questionIndex/teamCount)+1;let h=heading('سرعة البديهة','أسئلة عن عُمان وثقافة عامة • خمس جولات • 10 نقاط للصحيح');h+=`<div class="grid team-progress">${teams.map((team,i)=>`<div class="tile ${i===t&&!quizComplete?'turn-active':''}"><h3>${esc(team.name)}</h3><div class="round-dots">${Array.from({length:quizRounds},(_,j)=>{let a=quizResults[j*teamCount+i];return '<span class="dot '+(a?(a.correct?'win':'lose'):'')+'">'+(a?(a.correct?'✓':'×'):j+1)+'</span>'}).join('')}</div><p>${quizResults.filter((x,j)=>j%teamCount===i&&x.correct).length*10} / 50 نقطة</p></div>`).join('')}</div><div class="buttons host-only"><label>المستوى:</label><select onchange="changeQuizLevel(this.value)">${['الكل','متوسط','صعب'].map(v=>'<option '+(v===quizLevel?'selected':'')+'>'+v+'</option>').join('')}</select><button class="outline small" onclick="restartQuiz()">جولة جديدة</button></div>`;if(quizComplete)return h+'<h2>انتهت الجولات الخمس</h2><p>تم احتساب النقاط لجميع الفرق.</p><button class="primary" onclick="go(11)">لوحة النتائج</button>';h+=`<div class="turn-title" style="--accent:${accents[t]}">الجولة ${round} من 5 — دور ${esc(teams[t].name)}</div>`;if(!quizStarted&&!result)return h+'<p>السؤال مخفي حتى بدء الوقت.</p><button class="primary host-only" onclick="startQuiz()">عرض السؤال وبدء 15 ثانية</button>';h+=`<div class="question">${esc(q[0])}</div><div class="options">${q[1].map((v,i)=>`<button ${result?'disabled':''} style="${result?(i===q[2]?'background:#23665f':result.choice===i?'background:#843d46':''):''}" onclick="quizAnswer(${i})">${['أ','ب','ج','د'][i]}. ${esc(v)}</button>`).join('')}</div>`;if(result)h+=`<div class="answer">${result.correct?'إجابة صحيحة +10':result.timeout?'انتهى الوقت':'إجابة غير صحيحة'} — الإجابة: ${esc(q[1][q[2]])}</div><button class="primary host-only" onclick="nextQuestion()">${questionIndex===questions.length-1?'إنهاء المسابقة':'الدور التالي'}</button>`;return h}
+function quizContent(){const q=questions[questionIndex],t=questionIndex%teamCount,result=quizResults[questionIndex],round=Math.floor(questionIndex/teamCount)+1;let h=heading('سرعة البديهة','من بنك المقدّم • خمس جولات • 10 نقاط للصحيح');h+=`<div class="grid team-progress">${teams.map((team,i)=>`<div class="tile ${i===t&&!quizComplete?'turn-active':''}"><h3>${esc(team.name)}</h3><div class="round-dots">${Array.from({length:quizRounds},(_,j)=>{let a=quizResults[j*teamCount+i];return '<span class="dot '+(a?(a.correct?'win':'lose'):'')+'">'+(a?(a.correct?'✓':'×'):j+1)+'</span>'}).join('')}</div><p>${quizResults.filter((x,j)=>j%teamCount===i&&x.correct).length*10} / 50 نقطة</p></div>`).join('')}</div><div class="buttons host-only"><button class="outline small" onclick="restartQuiz()">جولة جديدة</button></div>`;if(quizComplete)return h+'<h2>انتهت الجولات الخمس</h2><p>تم احتساب النقاط لجميع الفرق.</p><button class="primary" onclick="go(11)">لوحة النتائج</button>';h+=`<div class="turn-title" style="--accent:${accents[t]}">الجولة ${round} من 5 — دور ${esc(teams[t].name)}</div>`;if(!quizStarted&&!result)return h+'<p>السؤال مخفي حتى بدء الوقت.</p><button class="primary host-only" onclick="startQuiz()">عرض السؤال وبدء 15 ثانية</button>';h+=`<div class="question">${esc(q[0])}</div><div class="options">${q[1].map((v,i)=>`<button ${result?'disabled':''} style="${result?(i===q[2]?'background:#23665f':result.choice===i?'background:#843d46':''):''}" onclick="quizAnswer(${i})">${['أ','ب','ج','د'][i]}. ${esc(v)}</button>`).join('')}</div>`;if(result)h+=`<div class="answer">${result.correct?'إجابة صحيحة +10':result.timeout?'انتهى الوقت':'إجابة غير صحيحة'} — الإجابة: ${esc(q[1][q[2]])}</div><button class="primary host-only" onclick="nextQuestion()">${questionIndex===questions.length-1?'إنهاء المسابقة':'الدور التالي'}</button>`;return h}
 const colors={'أحمر':'#df4b53','أزرق':'#3186df','أصفر':'#e2b52e','أخضر':'#3aaf72','بنفسجي':'#a361df'};function balls(names){return '<div class="balls">'+names.map(c=>`<div class="ball" style="background:${colors[c]}">${c}</div>`).join('')+'</div>'}function toggle(id){$(id).classList.toggle('hidden')}
 
 let imageBank=[],assignedImages=[],loadingReveal=false,imageRoundStarted=false,imageRoundEnded=false;
@@ -437,8 +432,8 @@ $('panel').innerHTML=h;drawTime();if([1,2,3,4,5,6,7,8,9,10].includes(tab)){const
 
 let soundOn=true,audioCtx=null,tvMode=false;
 try{soundOn=localStorage.getItem('arenaSound')!=='off'}catch(e){}
-const games=[['⚡','سرعة البديهة','٢٠ سؤالًا عن عُمان واللغة والمنطق والحساب','#24516b'],['🔴','لغز الكرات','فك التلميحات ورتّب الألوان','#623761'],['🎨','تحدي الصورة','الذاكرة والإبداع بالذكاء الاصطناعي','#805033'],['🔐','افتح الخزنة','اكتشف الرمز السري','#51447e'],['🧠','تحدي الذاكرة','احفظ العناصر قبل اختفائها','#27635d'],['💬','خمّن أشهر الإجابات','مواجهتان • ثماني خانات للإجابات','#795a36'],['🎭','التمثيل الصامت','مثّل دون كلام','#684579'],['🔗','اكتشف الرابط','ما العلاقة بين الكلمات؟','#17665a'],['🔠','تحدي الحروف','حرف واحد وخمسة تصنيفات','#286173'],['🚫','الكلمات الممنوعة','اشرح دون الكلمات المحظورة','#843d46']];
-function homeContent(){return `<div class="statusline"><span class="pill">١٠ مسابقات</span><span class="pill">${teams.length} فرق</span><span class="pill">نسخة عائلية 35</span></div><div class="setup"><button class="primary" onclick="newSession()">إنشاء مسابقة جديدة</button><span class="live-note">يمكن تعديل الأسماء أعلى الصفحة. إنشاء مسابقة جديدة يصفّر النقاط.</span></div><div class="game-grid">${games.map((g,i)=>`<button class="game-card" style="--game:${g[3]}" onclick="go(${i+1})"><span class="emoji">${g[0]}</span><strong>${g[1]}</strong><small>${g[2]}</small></button>`).join('')}</div><div class="buttons"><button class="gold" onclick="go(11)">🏆 لوحة النتائج</button><button class="outline" onclick="go(1)">ابدأ اللعب</button></div><p class="live-note">هذه النسخة تعمل من جهاز المقدم. دخول الهواتف المستقلة والمزامنة عبر الإنترنت غير مفعّلين بعد.</p>`}
+const games=[['⚡','سرعة البديهة','٢٠ سؤالًا من اختيار المقدّم','#24516b'],['🔴','لغز الكرات','فك التلميحات ورتّب الألوان','#623761'],['🎨','تحدي الصورة','الذاكرة والإبداع بالذكاء الاصطناعي','#805033'],['🔐','افتح الخزنة','اكتشف الرمز السري','#51447e'],['🧠','تحدي الذاكرة','احفظ العناصر قبل اختفائها','#27635d'],['💬','خمّن أشهر الإجابات','مواجهتان • ثماني خانات للإجابات','#795a36'],['🎭','التمثيل الصامت','مثّل دون كلام','#684579'],['🔗','اكتشف الرابط','ما العلاقة بين الكلمات؟','#17665a'],['🔠','تحدي الحروف','حرف واحد وخمسة تصنيفات','#286173'],['🚫','الكلمات الممنوعة','اشرح دون الكلمات المحظورة','#843d46']];
+function homeContent(){return `<div class="statusline"><span class="pill">١٠ مسابقات</span><span class="pill">${teams.length} فرق</span><span class="pill">نسخة عائلية 36</span></div><div class="setup"><button class="primary" onclick="newSession()">إنشاء مسابقة جديدة</button><span class="live-note">يمكن تعديل الأسماء أعلى الصفحة. إنشاء مسابقة جديدة يصفّر النقاط.</span></div><div class="game-grid">${games.map((g,i)=>`<button class="game-card" style="--game:${g[3]}" onclick="go(${i+1})"><span class="emoji">${g[0]}</span><strong>${g[1]}</strong><small>${g[2]}</small></button>`).join('')}</div><div class="buttons"><button class="gold" onclick="go(11)">🏆 لوحة النتائج</button><button class="outline" onclick="go(1)">ابدأ اللعب</button></div><p class="live-note">هذه النسخة تعمل من جهاز المقدم. دخول الهواتف المستقلة والمزامنة عبر الإنترنت غير مفعّلين بعد.</p>`}
 function newSession(keepNames=false){
   const message=keepNames?'إعادة المسابقة من البداية؟ ستُصفّر نقاط الفرق وتُمسح نتائج الجولات وصور التسليم، وتبقى أسماء الفرق.':'إنشاء مسابقة جديدة؟ سيتم تصفير النقاط ومسح الصور والتخمينات الحالية.';
   if(!confirm(message))return;
@@ -446,7 +441,7 @@ function newSession(keepNames=false){
   completedRace=null;
   completedVault=null;
   clearImageRound(false);
-  quizLevel='الكل';
+  
   resetQuizState();
   resetTeamGames();
   resetExtra();
